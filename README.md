@@ -30,6 +30,10 @@
 운동 기록·목표 관리 웹 서비스. Spring Boot + JWT 인증 백엔드와 React 대시보드로 구성했습니다.
 운동 기록/목표 CRUD, 기간별·목표별 통계와 차트, 캘린더, WebSocket(STOMP) 기반 알림, 구글맵 장소 검색 연동을 넣었습니다.
 
+**[office-automation-toolkit](https://github.com/SinMinu/office-automation-toolkit)** (공개 데모)
+엑셀 취합 · PDF 병합/분할 · 파일 이름 일괄 변경(되돌리기 포함) · 게시판 표 수집을 모은 업무 자동화 도구 모음입니다.
+샘플 데이터와 자동 테스트 5개를 넣어, 받은 뒤 `python run_pipeline.py` 한 번이면 결과를 바로 볼 수 있습니다.
+
 **그 외 작업(비공개 저장소)**
 - Python + OpenAI API로 시세 지표와 뉴스를 함께 판단해 매매 규칙을 실행하는 자동화 봇 (pyupbit·Selenium·Streamlit 대시보드, SQLite 거래 일지)
 - C# ASP.NET Core 8 MVC 블로그 + 그 데이터를 관리하는 WinForms 관리자 앱 (EF Core, SQL Server)
